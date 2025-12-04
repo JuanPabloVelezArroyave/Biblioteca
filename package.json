@@ -1,12 +1,15 @@
 {
   "name": "system-book",
   "version": "1.0.0",
-  "type": "module",
+  "description": "",
+  "main": "index.js",
   "scripts": {
-    "start": "node src/index.js",
-    "dev": "nodemon src/index.js"
-  },
+  "start": "nodemon src/index.js"
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
   "devDependencies": {
-    "nodemon": "^2.0.22"
+    "nodemon": "^3.1.10"
   }
 }
